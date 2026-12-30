@@ -69,7 +69,7 @@ Helmet-Violation-Detection-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/Helmet-Violation-Detection-System.git
+git clone https://github.com/hirodesai1428/Helmet-Violation-Detection-System.git
 cd Helmet-Violation-Detection-System
 ```
 
