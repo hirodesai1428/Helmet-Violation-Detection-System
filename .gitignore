@@ -1,0 +1,40 @@
+# Datasets & archives (hosted on Roboflow, excluded from GitHub)
+*.zip
+*.tar
+*.tar.gz
+dataset/
+datasets/
+data/
+train/
+valid/
+test/
+Helmet and Number Plate Detection*/
+
+# Other model weights (keep only the active trained model)
+*.pt
+!yolo26/best.pt
+
+# Generated outputs & sample media
+helmet_violations.csv
+detected_plates.txt
+output_result.*
+*.mp4
+*.avi
+*.mov
+*.mkv
+runs/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
