@@ -143,7 +143,7 @@ model.train(
 
 ## 👨‍💻 Author
 
-**Hero Desai**  
+**Hiro Desai**  
 M.Sc.IT | Python | Machine Learning | Computer Vision
 
 ## 📄 License
